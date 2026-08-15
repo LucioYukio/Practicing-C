@@ -1,0 +1,11 @@
+# Arquivos compilados
+*.exe
+*.o
+
+# Arquivos gerados pelo Code::Blocks
+*.layout
+*.depend
+
+# Diretórios de compilação
+bin/
+obj/
